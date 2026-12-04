@@ -4,10 +4,10 @@
 **Equipo:** S.I.U HUB  
 **Desafío:** Caracterización de usuarios del Hub Providencia  
 **Contraparte:** Municipalidad de Providencia / Hub Providencia  
-**Estado actual:** En desarrollo
+**Estado actual:** Prototipo funcional validado y presentado en la Feria Capstone (3 de diciembre de 2026)  
 **Página:** https://hubpass-seven.vercel.app/
 
-![Foto del equipo](bitacora/evidencias/equipo/imagen-grupal.jpeg)
+![Foto del equipo en la Feria Capstone](bitacora/evidencias/S14.EquipoStand.jpg)
 
 ## Descripción
 **Desafío Hub Providencia - Edificios Inteligentes**  
@@ -107,9 +107,16 @@ Emprendedores, startups, estudiantes, vecinos y visitantes del Hub Providencia, 
 | Páginas de recepción y administración (dashboard) | Benjamín | 24-11-2026 | Completado |
 | Validación interna del prototipo | Amanda | 24-11-2026 | Completado (31 de 34 pruebas) |
 | Póster de la Feria Capstone | Amanda| 25-11-2026 | Completado |
-| Corrección de errores pendientes de la validación | Benjamín | | Pendiente |
-| Feria Capstone | Equipo | 03-12-2026 | Pendiente |
-| Prueba con visitantes reales del Hub | Equipo | | Pendiente |
+| Corrección de errores y segunda validación | Benjamín, Amanda | 27-11-2026 | Completado (34 de 34 pruebas) |
+| Prueba con 2 usuarias reales | Amanda | 27-11-2026 | Completado |
+| Folletos A3 «Regístrate» y «Marca tu salida» | Amanda | 27-11-2026 | Completado |
+| Declaraciones del Hub y corrección del mensaje de RUT | Benjamín | 01-12-2026 | Completado |
+| Pitch y video de ensayo para la profesora | Amanda, Gerzon | 01-12-2026 | Completado |
+| Mini folletos y guía del stand | Amanda | 01-12-2026 | Completado |
+| Feria Capstone: pitch y stand | Equipo | 03-12-2026 | Completado |
+| Informe final | Equipo | 07-12-2026 | Pendiente |
+| Presentación final (12 minutos) | Equipo | 10-12-2026 | Pendiente |
+| Prueba piloto con visitantes reales del Hub | Equipo | | Propuesta como próximo paso |
 
 ## Índice de la bitácora
 - [S01 — Semana del 25 de agosto al 1 de septiembre de 2026](bitacora/S01.md)
@@ -123,6 +130,9 @@ Emprendedores, startups, estudiantes, vecinos y visitantes del Hub Providencia, 
 - [S09 — Semana del 3 al 10 de noviembre de 2026](bitacora/S09.md)
 - [S10 — Semana del 10 al 17 de noviembre de 2026](bitacora/S10.md)
 - [S11 — Semana del 24 de noviembre al 1 de diciembre de 2026](bitacora/S11.md)
+- [S12 — Días para corregir errores (26 y 27 de noviembre de 2026)](bitacora/S12.md)
+- [S13 — Preparación del pitch y de la feria (30 de noviembre y 1 de diciembre de 2026)](bitacora/S13.md)
+- [S14 — Feria Capstone (3 de diciembre de 2026)](bitacora/S14.md)
 
 > La S03 abarca dos semanas porque la del 15 al 21 de septiembre correspondió al
 > receso de Fiestas Patrias y no hubo sesión.
@@ -136,7 +146,10 @@ Emprendedores, startups, estudiantes, vecinos y visitantes del Hub Providencia, 
 - [Informe de cierre de la Unidad 2](bitacora/evidencias/S06/informe-unidad2.pdf)
 - [Informe Avance Final](bitacora/evidencias/S07/Informe_Avance.pdf)
 - [Presentacion Hub Pass](bitacora/evidencias/S07/Hub_Pass.pdf)
-  
+- [Póster de la Feria Capstone](bitacora/evidencias/S11/S11.PosterHUBPASS.png)
+- [Presentación del pitch](bitacora/evidencias/S13/S13.PitchHubPass.pdf)
+- [Mini folletos](bitacora/evidencias/S13/S13.MiniFolletos.pdf)
+
 ## Decisiones relevantes
 | Fecha | Decisión | Criterio o justificación |
 |---|---|---|
@@ -156,13 +169,17 @@ Emprendedores, startups, estudiantes, vecinos y visitantes del Hub Providencia, 
 | 03-11-2026 | Escanear el QR con la cámara de un celular en recepción | El lector físico GM65 no logró leer los códigos; era el plan B definido en el informe |
 | 10-11-2026 | Incluir a personas de 14 a 17 años y usar la opción "En búsqueda laboral" | Indicación de la profesora; la Ley 21.719 permite que los de 14 a 17 consientan solos |
 | 24-11-2026 | Validar con 10 usuarios de prueba y 34 casos de prueba | Probar el circuito completo antes de la feria y corregir errores en el momento |
+| 26-11-2026 | Que un responsable revise los cambios antes de publicar la página | Una versión publicada sin aviso deshizo arreglos ya hechos |
+| 27-11-2026 | Permitir marcar varias opciones en «Situación actual» y crear el folleto «Marca tu salida» | Resultados de la prueba con usuarias reales: hay personas que estudian y trabajan, y una no marcó su salida |
+| 01-12-2026 | Incluir las 3 declaraciones del Hub como casillas separadas, con la de imagen opcional | El formulario actual del Hub las exige; separarlas hace el consentimiento específico |
+| 02-12-2026 | Agregar al pitch la lámina «Fortalezas de Hub Pass» | Retroalimentación de la profesora: mostrar todo lo realizado y las fortalezas en los 2 minutos |
 
 ## Próximo hito
-*Actualizado al 24 de noviembre de 2026*
+*Actualizado al 4 de diciembre de 2026*
 
-Entregar el póster (25 de noviembre) y presentar Hub Pass en la Feria Capstone
-el 3 de diciembre con una demostración en vivo. Antes de la feria, corregir los
-errores pendientes de la validación y preparar el plan B con datos de prueba.
+Entregar el informe final el lunes 7 de diciembre a las 9:00 y realizar la
+presentación final de 12 minutos, con los cinco integrantes, el jueves 10 de
+diciembre.
 
 ## Uso y licencia
 Por definir con el equipo docente y la contraparte.
