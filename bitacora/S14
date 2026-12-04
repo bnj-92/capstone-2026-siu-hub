@@ -1,0 +1,95 @@
+# S14 — Feria Capstone
+
+## 📅 Fecha
+3 de diciembre de 2026
+
+## 📢 Antes de la feria (1 y 2 de diciembre)
+- El 1 de diciembre Amanda y Gerzon grabaron un video del pitch y se lo enviaron a la profesora. Se armó con las láminas y cada uno en un recuadro, y duró 1 minuto 31 segundos.
+- El 2 de diciembre la profesora envió su retroalimentación:
+  1. Agregar los logos de la universidad y del Hub en la portada.
+  2. En la solución, dejar claro que la sala se reserva en el mismo sistema.
+  3. Las transiciones y el tono estaban bien, pero había que presentar con más fuerza y energía.
+  4. Preguntó si en dos minutos se mostraba todo lo que hicimos y las mayores fortalezas de la propuesta.
+- Con eso se ajustó el pitch:
+  - Se agregaron los logos de la Universidad Mayor y del Hub en la portada.
+  - La lámina de solución ahora dice que la sala se reserva con la misma cuenta y menciona el pase del día.
+  - La lámina de valor pasó a llamarse **"Fortalezas de Hub Pass"**, con cuatro puntos: costo cero, funciona sin internet, QR diario y seguro, y datos para decidir.
+  - Se ajustó el diálogo para aprovechar los 2 minutos.
+
+## 🏠 Trabajo realizado en la feria
+
+### Acuerdos
+**Pitch**
+- Amanda y Gerzon presentaron el pitch: Gerzon con el problema, la solución y el cierre, y Amanda con la validación, la prueba con usuarias reales y las fortalezas.
+- Duró los 2 minutos y no hubo errores.
+- Lo evaluaron tres jurados: dos de la universidad y uno del Hub Providencia.
+
+**Stand**
+- Benjamín, Josué y Valentina atendieron el stand, vestidos de negro.
+- En el stand había:
+  - El póster pegado en cartón y los dos folletos A3 a los lados.
+  - Mini folletos para regalar.
+  - Dos computadores, uno con el dashboard.
+  - Un cartel con la pregunta "¿Qué tan fácil fue registrarse en Hub Pass?" para pegar post-its.
+  - Dulces para los visitantes.
+- Al final no se hicieron las flechas.
+
+**Resultados con los visitantes**
+- Fue poca gente al stand.
+- Los visitantes se registraron en su celular con el QR de los folletos y dejaron **9 post-its**, todos positivos:
+  - "Muy fácil e intuitivo"
+  - "Muy rápido y eficiente"
+  - "Fácil, me gustó el diseño"
+  - "Me encantó, fácil de usar" (4 de 5 estrellas)
+  - "Genial para registrarse"
+  - "Bastante innovador"
+  - "Está bonito"
+  - "Está bonito el stand"
+  - Una nota de 5 estrellas
+- La mayoría escribió un comentario en vez de una nota del 1 al 5, así que no se puede sacar un promedio. Solo dos personas pusieron estrellas (5 y 4 de 5).
+
+## 📌 Avances obtenidos
+- Pitch presentado dentro de los 2 minutos, con los ajustes de la profesora.
+- Stand armado con demostración en vivo, póster, folletos y cartel de comentarios.
+- Primera opinión de personas externas al equipo: 9 comentarios positivos sobre el registro.
+
+## ⚠️ Problemas o dificultades
+- Hubo pocos visitantes en el stand.
+- La mayoría no escribió una nota del 1 al 5, solo comentarios.
+- No se hicieron las flechas para el stand.
+
+## 📌 Tareas pendientes
+- Revisar en Supabase cuántas personas se registraron en la feria y borrar esas cuentas.
+- Completar el informe final con los resultados de la feria (entrega el lunes 7 de diciembre a las 9:00).
+- Preparar la presentación final de 12 minutos, en la que presentan los cinco integrantes (jueves 10 de diciembre).
+- Esperar los resultados del pitch y del mejor stand.
+
+## 📷 Evidencias
+
+**Equipo en el stand**
+
+![📄 Feria — Equipo en el stand (JPG)](evidencias/S14.EquipoStand.jpg)
+
+**Póster y folleto «Regístrate una sola vez»**
+
+![📄 Feria — Póster y folleto (JPG)](evidencias/S14.PosterYFolleto.jpg)
+
+**Póster y folleto «¿Te vas? Marca tu salida»**
+
+![📄 Feria — Póster y folleto de salida (JPG)](evidencias/S14.PosterYFolletoSalida.jpg)
+
+**Mesa preparada antes de abrir el stand**
+
+![📄 Feria — Mesa preparada (JPG)](evidencias/S14.MesaPreparada.jpg)
+
+**Cartel con los comentarios de los visitantes**
+
+![📄 Feria — Cartel de post-its (JPG)](evidencias/S14.CartelPostits.jpg)
+
+**Mesa con los post-its y los mini folletos**
+
+![📄 Feria — Mesa con post-its (JPG)](evidencias/S14.MesaConPostits.jpg)
+
+**Visitantes en el stand**
+
+![📄 Feria — Visitantes (JPG)](evidencias/S14.Visitantes.jpg)
